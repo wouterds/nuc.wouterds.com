@@ -26,7 +26,7 @@
     "@commitlint/config-conventional": "^21.2.0",
     "@react-router/dev": "^8.5.5",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "knip": "^6.46.1",
     "lefthook": "^2.3.3",
